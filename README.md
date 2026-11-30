@@ -198,7 +198,7 @@ Intelliviews transforms hiring by:
 
 ## 📄 License
 
-[Add license information]
+This project is licensed under the [MIT License](./LICENSE).
 
 ---
 
